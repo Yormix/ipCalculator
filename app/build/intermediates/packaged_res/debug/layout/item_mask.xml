@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_group_item"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:layout_marginBottom="10dp">
+
+    <TextView
+        android:id="@+id/tvMaskLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#1A237E"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#C5CAE9"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvMaskContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#37474F"
+        android:textSize="12sp"
+        android:fontFamily="monospace"
+        android:lineSpacingExtra="4dp"/>
+
+</LinearLayout>

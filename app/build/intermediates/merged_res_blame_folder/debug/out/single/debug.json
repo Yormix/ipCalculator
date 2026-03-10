@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_btn_danger.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_btn_danger.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_header.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_header.xml"
+    },
+    {
+        "merged": "com.example.ipcalculator.app-merged_res-32:/layout_activity_main.xml.flat",
+        "source": "com.example.ipcalculator.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_ip_item.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_ip_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_class_badge.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_class_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_btn_success.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_btn_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\layout_item_group.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\layout\\item_group.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_delete_btn.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_delete_btn.xml"
+    },
+    {
+        "merged": "com.example.ipcalculator.app-merged_res-32:/layout_item_mask.xml.flat",
+        "source": "com.example.ipcalculator.app-main-34:/layout/item_mask.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_group_item.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_group_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_label.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_label.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_badge.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\layout_item_ip.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\layout\\item_ip.xml"
+    },
+    {
+        "merged": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-merged_res-32:\\drawable_bg_btn_primary.xml.flat",
+        "source": "C:\\Users\\User\\.gradle\\daemon\\8.2\\com.example.ipcalculator.app-main-34:\\drawable\\bg_btn_primary.xml"
+    }
+]
