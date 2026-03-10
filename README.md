@@ -1,4 +1,4 @@
-# 🌐 IP Network Classifier - Android App
+# IP Network Classifier - Android App
 
 ## ¿Qué hace la app?
 
@@ -6,7 +6,7 @@ Permite ingresar múltiples direcciones IP, identificar automáticamente su **cl
 
 ---
 
-## 📐 Lógica de clasificación
+## Lógica de clasificación
 
 | Clase | Rango primer octeto | Máscara por defecto | Red resultante |
 |-------|-------------------|---------------------|----------------|
@@ -16,7 +16,7 @@ Permite ingresar múltiples direcciones IP, identificar automáticamente su **cl
 
 ---
 
-## 🚀 Cómo importar en Android Studio
+## Cómo importar en Android Studio
 
 1. Descomprime `IPCalculator.zip`
 2. Abre Android Studio → **File → Open**
@@ -26,7 +26,7 @@ Permite ingresar múltiples direcciones IP, identificar automáticamente su **cl
 
 ---
 
-## 📱 Pantallas de la app
+## Pantallas de la app
 
 ### Sección 1: Ingreso de IPs
 - Campo de texto para ingresar la IP
@@ -36,15 +36,15 @@ Permite ingresar múltiples direcciones IP, identificar automáticamente su **cl
 ### Sección 2: Lista de IPs
 - Cada IP muestra: etiqueta (a, b, c...), dirección IP, clase detectada, red calculada
 - Botón ✕ para eliminar una IP individual
-- Botón **🔀 AGRUPAR REDES** → calcula y muestra los grupos
-- Botón **🗑 LIMPIAR** → borra todo
+- Botón * AGRUPAR REDES** → calcula y muestra los grupos
+- Botón * LIMPIAR** → borra todo
 
 ### Sección 3: Resultados
 - Cada tarjeta muestra la red, su clase, y las IPs que pertenecen a ella
 
 ---
 
-## ✅ Ejemplos del ejercicio práctico
+## Ejemplos del ejercicio práctico
 
 ### Ejercicio 1:
 ```
@@ -80,7 +80,7 @@ Resultado:
 
 ---
 
-## 📦 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 IPCalculator/
